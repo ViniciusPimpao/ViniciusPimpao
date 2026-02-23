@@ -1,13 +1,5 @@
 Undergraduate Physics student at the State University of Maringá. Currently an undergraduate research fellow at the same institution in Complex Systems, with an emphasis on Complex Networks.
 
-## Current research project
-**2025 - Present**<br>
-Introduction to the theory of complex networks with application in chess
-
-* Advisor: Haroldo V. Ribeiro,
-* Funding: Brazilian National Council for Scientific and Technological Development (CNPq) - scholarship,
-* State: Ongoing (process number: 176944/2025-7).
-
 ## Technical stack
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
@@ -52,22 +44,17 @@ State University of Maringá, UEM, Brazil. Exact Science Center, Physics Departm
 **State University of Maringá, UEM, Brazil. Exact Science Center, Physics Department.**<br>
 **08/2025 - Present**<br>
 Research and development fellow
-* Link: CNPq scholarship holder,
+* Advisor: Haroldo V. Ribeiro,
+* Funding: Brazilian National Council for Scientific and Technological Development (CNPq) - scholarship,
 * Position: Undergraduate research fellow (UEM),
+* State: Ongoing (process number: 176944/2025-7).
 * Program: Institutional Program for Scientific Initiation Scholarships (PIBIC).
 
-Research lines:
-1. Data analysis,
-2. Statistical physics,
-3. Complex systems,
-4. Complex networks.
-
 ## Research interests
-**1.** Statistical physics and thermodynamics.
-
-**2.** Data analysis.
-
-**3.** Applied probability and statistics.
+**1.** Statistical physics and thermodynamics;<br>
+**2.** Data analysis;<br>
+**3.** Complex systems;<br>
+**4.** Complex networks.
 
 ## Languages
 * **Portuguese:** Understands well, speaks well, reads well, writes well
